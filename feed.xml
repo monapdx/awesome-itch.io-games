@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Awesome itch.io Games</title>
+    <link>https://github.com/monapdx/awesome-itch.io-games</link>
+    <description>New games added to Awesome itch.io Games.</description>
+    <atom:link href="https://raw.githubusercontent.com/monapdx/awesome-itch.io-games/main/feed.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>
