@@ -28,6 +28,7 @@
 - **[Feedback Rail](https://gr0n.itch.io/feedback-rail)** — Momentum-based rail riding arcade experience.
 - **[Trainsaw](https://profour.itch.io/trainsaw)** — Chaotic train-themed arcade action.
 - **[Skyline Snatcher](https://rabidtomato.itch.io/skyline-snatcher)** — Fast-paced arcade game about grabbing objects across a city skyline.
+- **[Smoove Off](https://foundrybell.itch.io/smoove-off)** — Slap the miner's cheeks on the beat. Coal flies into the bucket.
 
 
 ## <img src="https://raw.githubusercontent.com/monapdx/awesome-itch.io-games/refs/heads/main/joystick-icon.gif" width="30"> Puzzle
@@ -46,6 +47,8 @@
 - **[Riddle Zen](https://admurin.itch.io/riddle-zen)** — Calm, logic-based riddles.
 - **[Bees Save Themselves](https://clema.itch.io/ld56)** — Experimental jam project.
 - **[Meikyu](https://kshift.itch.io/meikyu)** — Daily logic & deduction game.
+- **[Connect Bell](https://foundrybell.itch.io/connect-bell)** — Sixty seconds. Five little friends, waiting to be connected.
+- **[Castle Lanes](https://igordev.itch.io/castle-lanes)** A competitive builder-autobattler inspired by the Warcraft III Castle Fight maps. 
 
 
 ## <img src="https://raw.githubusercontent.com/monapdx/awesome-itch.io-games/refs/heads/main/M.png" height="23"> Word
