@@ -19,27 +19,15 @@ body:
       label: Genre
       description: Select the primary genre of the game.
       options:
-        - Arcade
-        - Casual
-        - Puzzle
-        - Shooter
         - Hidden Object
-        - Narrative
-        - Card
+        - Arcade
+        - Puzzle
         - Word
-        - Simulation
+        - Narrative
         - City Builder
         - Cooking
-        - Time Management
-        - Trivia
-        - Logic
-        - Sports
-        - Strategy
-        - Tetris
-        - Board
-        - Racing
-        - Fashion
-        - Other
+        - Simulation
+        - Card
     validations:
       required: true
 
@@ -49,5 +37,14 @@ body:
       label: Game Link
       description: Paste the URL to the game's itch.io page.
       placeholder: https://example.itch.io/game-name
+    validations:
+      required: true
+
+  - type: textarea
+    id: game-description
+    attributes:
+      label: Game Description
+      description: Describe the game in one sentence of 12 words or fewer.
+      placeholder: Climb a mountain by jumping and dashing past hazards.
     validations:
       required: true
