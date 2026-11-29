@@ -1,0 +1,41 @@
+name: Add approved itch.io game
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+
+jobs:
+  add-game:
+    if: >-
+      github.event.issue.pull_request == null &&
+      github.event.issue.state == 'open' &&
+      github.event.comment.user.login == github.repository_owner &&
+      github.event.comment.body == '/approve'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Add game and update RSS
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard FETCH_HEAD
+            python3 scripts/add_approved_game.py
+            if git diff --quiet -- README.md; then
+              exit 0
+            fi
+            python3 scripts/update_rss.py
+            git add README.md feed.xml scripts/rss-seen-urls.json
+            git commit -m "Add approved itch.io game (#$(jq -r '.issue.number' "$GITHUB_EVENT_PATH"))"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep "$attempt"
+          done
+          exit 1

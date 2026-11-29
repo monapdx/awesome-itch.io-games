@@ -6,6 +6,7 @@ import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import format_datetime
+from html import unescape
 from pathlib import Path
 
 REPOSITORY = "https://github.com/monapdx/awesome-itch.io-games"
@@ -70,7 +71,7 @@ def main():
                 continue
             seen.add(url)
             item = ET.Element("item")
-            ET.SubElement(item, "title").text = title
+            ET.SubElement(item, "title").text = unescape(title)
             ET.SubElement(item, "link").text = url
             ET.SubElement(item, "guid", isPermaLink="true").text = url
             ET.SubElement(item, "description").text = description
