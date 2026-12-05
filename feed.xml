@@ -6,6 +6,14 @@
     <description>New games added to Awesome itch.io Games.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/awesome-itch.io-games/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>AI Overrun</title>
+      <link>https://jk9393.itch.io/ai-overrun</link>
+      <guid isPermaLink="true">https://jk9393.itch.io/ai-overrun</guid>
+      <description>Explore and crash vehicles in an AI-assisted robot sandbox demo with gore.</description>
+      <category>Arcade</category>
+      <pubDate>Sat, 05 Dec 2026 21:39:41 GMT</pubDate>
+    </item>
+    <item>
       <title>Smoove Off</title>
       <link>https://foundrybell.itch.io/smoove-off</link>
       <guid isPermaLink="true">https://foundrybell.itch.io/smoove-off</guid>
