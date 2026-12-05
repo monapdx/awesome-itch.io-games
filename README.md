@@ -29,6 +29,7 @@
 - **[Trainsaw](https://profour.itch.io/trainsaw)** — Chaotic train-themed arcade action.
 - **[Skyline Snatcher](https://rabidtomato.itch.io/skyline-snatcher)** — Fast-paced arcade game about grabbing objects across a city skyline.
 - **[Smoove Off](https://foundrybell.itch.io/smoove-off)** — Slap the miner's cheeks on the beat. Coal flies into the bucket.
+- **[AI Overrun](https://jk9393.itch.io/ai-overrun)** — Explore and crash vehicles in an AI-assisted robot sandbox demo with gore.
 
 
 ## <img src="https://raw.githubusercontent.com/monapdx/awesome-itch.io-games/refs/heads/main/joystick-icon.gif" width="30"> Puzzle
