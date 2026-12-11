@@ -6,6 +6,30 @@
     <description>New games added to Awesome itch.io Games.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/awesome-itch.io-games/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Royal Gems</title>
+      <link>https://featurekreep.itch.io/royal-gems</link>
+      <guid isPermaLink="true">https://featurekreep.itch.io/royal-gems</guid>
+      <description>Retro PICO-8 match-three puzzler with combinable power-ups and limited-move challenges.</description>
+      <category>Puzzle</category>
+      <pubDate>Fri, 11 Dec 2026 21:45:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>Make Me Happy</title>
+      <link>https://f-leroux.itch.io/make-me-happy</link>
+      <guid isPermaLink="true">https://f-leroux.itch.io/make-me-happy</guid>
+      <description>Incremental simulation in which a persistent AI assistant attempts to satisfy a single user.</description>
+      <category>Simulation</category>
+      <pubDate>Fri, 11 Dec 2026 21:45:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>Please the Queen</title>
+      <link>https://tengunsfw.itch.io/pleasethequeen</link>
+      <guid isPermaLink="true">https://tengunsfw.itch.io/pleasethequeen</guid>
+      <description>Adult-only (18+) pixel-art management game with timed challenges, upgrades and incremental progression.</description>
+      <category>Simulation</category>
+      <pubDate>Fri, 11 Dec 2026 21:45:01 GMT</pubDate>
+    </item>
+    <item>
       <title>Little City</title>
       <link>https://yaoderek.itch.io/littlecity</link>
       <guid isPermaLink="true">https://yaoderek.itch.io/littlecity</guid>
