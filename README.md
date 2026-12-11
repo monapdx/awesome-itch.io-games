@@ -35,6 +35,8 @@
 
 ## <img src="https://raw.githubusercontent.com/monapdx/awesome-itch.io-games/refs/heads/main/joystick-icon.gif" width="30"> Puzzle
 
+- **[Royal Gems](https://featurekreep.itch.io/royal-gems)** — Retro PICO-8 match-three puzzler with combinable power-ups and limited-move challenges.
+
 - **[Scatterhoard](https://pixel-bubble.itch.io/scatterhoard)** — Fast-paced arcade hoarding and dodging chaos.
 - **[Domino Grove](https://ezra-szanton.itch.io/domino-grove)** — Relaxing domino placement puzzles.
 - **[Tetrisland](https://janistch.itch.io/tetrisland)** — Puzzle building inspired by Tetris.
@@ -118,6 +120,10 @@
 
 
 ## Simulation
+
+- **[Make Me Happy](https://f-leroux.itch.io/make-me-happy)** — Incremental simulation in which a persistent AI assistant attempts to satisfy a single user.
+
+- **[Please the Queen](https://tengunsfw.itch.io/pleasethequeen)** — Adult-only (18+) pixel-art management game with timed challenges, upgrades and incremental progression.
 
 - **[Good Impression](https://ellian.itch.io/good-impression)** — Race against the clock to tidy up your apartment before your visitor arrives.
 - **[Impeached](https://oddbird.itch.io/impeached)** — Political narrative with branching choices.
