@@ -6,6 +6,54 @@
     <description>New games added to Awesome itch.io Games.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/awesome-itch.io-games/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Eye Catching</title>
+      <link>https://pixelmeat.itch.io/eye-catching</link>
+      <guid isPermaLink="true">https://pixelmeat.itch.io/eye-catching</guid>
+      <description>Cartoon hidden-object scenes with randomized targets and multiplayer modes.</description>
+      <category>Hidden Object</category>
+      <pubDate>Fri, 11 Dec 2026 12:22:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>Lot by Lot</title>
+      <link>https://alexmattson.itch.io/lotbylot</link>
+      <guid isPermaLink="true">https://alexmattson.itch.io/lotbylot</guid>
+      <description>Card-driven city builder with strategic placement and economic chain reactions.</description>
+      <category>City Builder</category>
+      <pubDate>Fri, 11 Dec 2026 12:22:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>À la carte</title>
+      <link>https://rallipi.itch.io/a-la-carte</link>
+      <guid isPermaLink="true">https://rallipi.itch.io/a-la-carte</guid>
+      <description>Combine ingredient cards, serve guests and manage a small restaurant.</description>
+      <category>Cooking</category>
+      <pubDate>Fri, 11 Dec 2026 12:22:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>Clockwork Café: One More Order</title>
+      <link>https://studio-0-0.itch.io/clockwork-cafe</link>
+      <guid isPermaLink="true">https://studio-0-0.itch.io/clockwork-cafe</guid>
+      <description>Café time-management game with 60 levels, machine upgrades and wind-up customers.</description>
+      <category>Cooking</category>
+      <pubDate>Fri, 11 Dec 2026 12:22:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tidy Gigs: Cozy Organizer</title>
+      <link>https://thegoldenwolf.itch.io/tidy-gigs-cozy-organizer</link>
+      <guid isPermaLink="true">https://thegoldenwolf.itch.io/tidy-gigs-cozy-organizer</guid>
+      <description>Run a cozy tidying service, cleaning rooms and organizing belongings.</description>
+      <category>Simulation</category>
+      <pubDate>Fri, 11 Dec 2026 12:22:38 GMT</pubDate>
+    </item>
+    <item>
+      <title>Paper Soldiers</title>
+      <link>https://andriy-bychkovskyi.itch.io/paper-soldiers</link>
+      <guid isPermaLink="true">https://andriy-bychkovskyi.itch.io/paper-soldiers</guid>
+      <description>Tactical deck-building game about leading a rebellion against tyranny.</description>
+      <category>Card</category>
+      <pubDate>Fri, 11 Dec 2026 12:22:38 GMT</pubDate>
+    </item>
+    <item>
       <title>AI Overrun</title>
       <link>https://jk9393.itch.io/ai-overrun</link>
       <guid isPermaLink="true">https://jk9393.itch.io/ai-overrun</guid>
