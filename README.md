@@ -100,6 +100,7 @@
 - **[Toy Box Metropolis](https://seconddimension.itch.io/toy-box-metropolis)** — Creative city-building sandbox with toy-like visuals.
 - **[Sort the Court](https://graebor.itch.io/sort-the-court)** — Decision-based kingdom management game.
 - **[Lot by Lot](https://alexmattson.itch.io/lotbylot)** — Card-driven city builder with strategic placement and economic chain reactions.
+- **[Little City](https://yaoderek.itch.io/littlecity)** — Cozy 3D town-building sandbox with combinable blocks, 83 unique buildings and animated townspeople.
 
 
 ## <img src="https://raw.githubusercontent.com/monapdx/awesome-itch.io-games/refs/heads/main/1770194831159.png" width="20"> Cooking
