@@ -13,6 +13,7 @@
 - **[Hidden Hearts](https://edens-lost.itch.io/hidden-hearts)** — Search for hidden hearts in detailed scenes.
 - **[Nippets](https://blink-industries.itch.io/nippets)** — Fragmented storytelling through short scenes.
 - **[Meow Moments](https://menssana.itch.io/meow-moments)** — Cozy collection of cat-themed mini experiences.
+- **[Eye Catching](https://pixelmeat.itch.io/eye-catching)** — Cartoon hidden-object scenes with randomized targets and multiplayer modes.
 
 
 ## <img src="https://raw.githubusercontent.com/monapdx/awesome-itch.io-games/refs/heads/main/pac-man.png" width="22"> Arcade
@@ -98,6 +99,7 @@
 - **[Tiny Kingdom](https://neltile.itch.io/tiny-kingdom)** — Resource-based micro kingdom builder.
 - **[Toy Box Metropolis](https://seconddimension.itch.io/toy-box-metropolis)** — Creative city-building sandbox with toy-like visuals.
 - **[Sort the Court](https://graebor.itch.io/sort-the-court)** — Decision-based kingdom management game.
+- **[Lot by Lot](https://alexmattson.itch.io/lotbylot)** — Card-driven city builder with strategic placement and economic chain reactions.
 
 
 ## <img src="https://raw.githubusercontent.com/monapdx/awesome-itch.io-games/refs/heads/main/1770194831159.png" width="20"> Cooking
@@ -111,6 +113,8 @@
 - **[Kitty Burger](https://kittykittyburger.itch.io/kitty-burger)** — Adorable burger-making chaos.
 - **[Acorn Cafe](https://bliakher.itch.io/acorn-cafe)** — Cozy café management with woodland vibes.
 - **[Cosy Bear Cafe](https://sproutcoo.itch.io/cosy-bear-cafe)** — Relaxing café sim with cute animals.
+- **[À la carte](https://rallipi.itch.io/a-la-carte)** — Combine ingredient cards, serve guests and manage a small restaurant.
+- **[Clockwork Café: One More Order](https://studio-0-0.itch.io/clockwork-cafe)** — Café time-management game with 60 levels, machine upgrades and wind-up customers.
 
 
 ## Simulation
@@ -123,6 +127,7 @@
 - **[Smash or Pass (Demo)](https://electroslag.itch.io/smash-or-pass-demo)** — Humorous choice-based game built around quick decisions.
 - **[Pixel Room Creator](https://rainwinther.itch.io/pixelroomcreator)** — Create a cozy reading nook, a retro gaming basement, or a chaotic home office ... it's up to you!
 - **[My Micro Room](https://mkrysht.itch.io/my-micro-room)** — This game is basically a love letter to those flash games from the 2010s.
+- **[Tidy Gigs: Cozy Organizer](https://thegoldenwolf.itch.io/tidy-gigs-cozy-organizer)** — Run a cozy tidying service, cleaning rooms and organizing belongings.
 
 
 ## <img src="https://raw.githubusercontent.com/monapdx/awesome-itch.io-games/refs/heads/main/cards-icon.gif" width="30"> Card
@@ -133,3 +138,6 @@
 - **[Dungeon Deck](https://incinious.itch.io/dungeon-deck)** — Deck-building dungeon crawler.
 - **[PokerDungeon](https://calculus2.itch.io/pokerdungeon)** — Poker mechanics fused with dungeon gameplay.
 - **[Feed the Void](https://barribob.itch.io/feed-the-void)** — Incremental strategy game about consuming and expanding into nothingness.
+- **[Paper Soldiers](https://andriy-bychkovskyi.itch.io/paper-soldiers)** — Tactical deck-building game about leading a rebellion against tyranny.
+
+
