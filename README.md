@@ -78,7 +78,6 @@
 - **[The Purge: Desperation](https://aak581.itch.io/the-purge-desperation)** — Survival-focused action experience.
 - **[Pick and Poke](https://twotinydice.itch.io/pick-and-poke)** — Relaxed interactive poking and discovery game.
 - **[Voir Dire](https://dmullinsgames.itch.io/voir-dire)** — Legal-themed narrative with decision-making.
-- **[Good Impression](https://ellian.itch.io/good-impression)** — Narrative about social interactions.
 - **[A Thousand Words to Tell I Love You](https://ratart-studio.itch.io/a-thousand-words-to-tell-i-love-you)** — Emotional story about expressing love.
 - **[Confidential Killings](https://branegames.itch.io/confidential-killings)** — Dark, story-driven mystery centered around secretive crimes.
 - **[Letting Go](https://little-moon-games.itch.io/letting-go)** — Emotional narrative about loss and acceptance.
@@ -120,6 +119,7 @@
 
 ## Simulation
 
+- **[Good Impression](https://ellian.itch.io/good-impression)** — Race against the clock to tidy up your apartment before your visitor arrives.
 - **[Impeached](https://oddbird.itch.io/impeached)** — Political narrative with branching choices.
 - **[My Pixel Playground](https://rsvp-asap.itch.io/my-pixel-playground)** — Sandbox-style creative simulation.
 - **[Tiny Apple](https://docgeraud.itch.io/tiny-apple)** — Minimalist simulation about growing and collecting apples.
