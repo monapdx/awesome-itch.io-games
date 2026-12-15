@@ -6,6 +6,22 @@
     <description>New games added to Awesome itch.io Games.</description>
     <atom:link href="https://raw.githubusercontent.com/monapdx/awesome-itch.io-games/main/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Castle Lanes</title>
+      <link>https://igordev.itch.io/castle-lanes</link>
+      <guid isPermaLink="true">https://igordev.itch.io/castle-lanes</guid>
+      <description>A competitive builder-autobattler inspired by the Warcraft III Castle Fight maps.</description>
+      <category>Puzzle</category>
+      <pubDate>Tue, 15 Dec 2026 04:12:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>Puzzle Fern</title>
+      <link>https://soler-yang.itch.io/puzzle-fern</link>
+      <guid isPermaLink="true">https://soler-yang.itch.io/puzzle-fern</guid>
+      <description>Collection of 24 classic and daily logic, number, picture, and word games.</description>
+      <category>Puzzle</category>
+      <pubDate>Tue, 15 Dec 2026 04:12:15 GMT</pubDate>
+    </item>
+    <item>
       <title>Royal Gems</title>
       <link>https://featurekreep.itch.io/royal-gems</link>
       <guid isPermaLink="true">https://featurekreep.itch.io/royal-gems</guid>
