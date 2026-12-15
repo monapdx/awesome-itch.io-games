@@ -52,7 +52,8 @@
 - **[Bees Save Themselves](https://clema.itch.io/ld56)** — Experimental jam project.
 - **[Meikyu](https://kshift.itch.io/meikyu)** — Daily logic & deduction game.
 - **[Connect Bell](https://foundrybell.itch.io/connect-bell)** — Sixty seconds. Five little friends, waiting to be connected.
-- **[Castle Lanes](https://igordev.itch.io/castle-lanes)** A competitive builder-autobattler inspired by the Warcraft III Castle Fight maps. 
+- **[Castle Lanes](https://igordev.itch.io/castle-lanes)** — A competitive builder-autobattler inspired by the Warcraft III Castle Fight maps.
+- **[Puzzle Fern](https://soler-yang.itch.io/puzzle-fern)** — Collection of 24 classic and daily logic, number, picture, and word games.
 
 
 ## <img src="https://raw.githubusercontent.com/monapdx/awesome-itch.io-games/refs/heads/main/M.png" height="23"> Word
